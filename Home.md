@@ -1,4 +1,4 @@
-Welcome to the BoardgamePrices wiki!
+# Welcome to the BoardgamePrices wiki!
 
 Here I will lay down a brief description of each file currently in the repo:
 
@@ -14,6 +14,6 @@ Here I will lay down a brief description of each file currently in the repo:
 
 - **main_routine.py:** This file aggregates the output of all the _*spyder.py_ files and saves the output in Excel format under the _data_ directory.
 
-- **sched.bat:** A batch file that sends the command through the command line to run _main_routine.py_.
+- **sched.bat:** A batch file that sends the command through the command line to run _main_routine.py_. This file is run daily. Instead of the _scheduler_ package, this daily run has been set up using Window's Task Scheduler.
 
 - **utilities.py:** A collection of utility functions used by the different _*spyder.py_ files.
